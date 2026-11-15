@@ -160,7 +160,7 @@ CompareAdjective  = [
 ["would be best at a birthday party"],
 ["attracts the most bees"],
 ["would influencers do a viral video about"],
-["would mean trouble if used by a supervillain"],
+["would cause trouble if used by a supervillain"],
 ["has the best stories to tell"],
 ["would you bring on a romantic Valentines Day date"],
 ["makes everyone the most uncomfortable"],

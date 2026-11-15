@@ -350,7 +350,7 @@ RidicQuestion = [
 ["If you could invent a holiday, what would it celebrate?"],
 ["In 24 hours, you'll receive $1 for every mile you are from your current location. What's your strategy?"],
 ["What would it be fun to fill a bathtub with, then get in?"],
-
+["What is a museum that should exist?"],
 
 
 
