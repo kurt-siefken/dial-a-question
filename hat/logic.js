@@ -1,3 +1,6 @@
+setTimeout(function(){
+    document.body.className="";
+},500);
 
 const hat = document.getElementById("hat-shaker");
 const sceneDisplay = document.getElementById("scene-card");

@@ -1,3 +1,6 @@
+setTimeout(function(){
+    document.body.className="";
+},500);
 
 function createDivWithTenItems(array) {
 

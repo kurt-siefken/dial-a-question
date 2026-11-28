@@ -1,3 +1,7 @@
+setTimeout(function(){
+    document.body.className="";
+},500);
+
 let selectedTime = null;
 const countdownEl = document.getElementById("TimerButton");
 

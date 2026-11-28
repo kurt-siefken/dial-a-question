@@ -1,117 +1,149 @@
 <!DOCTYPE html>
-<html style="height: 100%;">
+<html lang="en">
 <head>
-<title>Dial-A-Question</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dial a Question</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Comic+Neue&family=Special+Elite&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css">
-<link rel="icon" type="image/x-icon" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
 
-
-
-
-
-<link rel="stylesheet" href="base.css">
-<link rel="stylesheet" href="menu/menu.css">
-<script type="text/javascript" src="menu/menu.js" defer></script>
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Comic+Neue&family=Special+Elite&display=swap" rel="stylesheet">	
 </head>
 
-<body id="pagebody"  class="preload">
+<body>
+
+<main class="game-container">
+
+    <header class="site-header">
+        <h1>Dial a Question</h1>
+        <p>and other conversational games</p>
+    </header>
+
+    <!-- FLAGSHIP GAME -->
+
+
+
+            <a href="dial/index.html" class="game-card">
+                <h3 style="--game-color: #203eaa;">
+                    Dial a Question
+                </h3>
+                <div class="game-content">
+                    <img src="dial.png" alt="">
+                    <div>
+            <h4>Spin and answer.</h4>
+            <p>A low-pressure game to get people talking.</p>
+                    </div>
+                </div>
+            </a>
+
+
+    <!-- CONVERSATIONAL GAMES -->
+
+    <section class="game-section">
+
+        <h2 class="section-title">More Conversational Games</h2>
+
+        <div class="game-grid">
+
+            <a href="rather/index.html" class="game-card">
+                <h3 style="--game-color: #900000;">
+                    Would You Rather...?
+                </h3>
+                <div class="game-content">
+                    <img src="rather.png" alt="">
+                    <div>
+                        <h4>Pick your preference.</h4>
+                        <p>Choose between thousands of ridiculous dilemmas.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="superlatives/index.html" class="game-card">
+                <h3 style="--game-color: #086000;">
+                    Weird Superlatives
+                </h3>
+                <div class="game-content">
+                    <img src="compare.png" alt="">
+                    <div>
+                        <h4>Find your fave.</h4>
+                        <p>Decide the best choice in absurd scenarios.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="hat/index.html" class="game-card">
+                <h3 style="--game-color: #800080;">
+                    Scenes From a Hat
+                </h3>
+                <div class="game-content">
+                    <img src="hat.png" alt="">
+                    <div>
+                        <h4>Create a scene.</h4>
+                        <p>The classic improv game of rapid-fire scenarios.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="ding/index.html" class="game-card">
+                <h3 style="--game-color: #9d502b;">
+                    Beat the Ding!
+                </h3>
+                <div class="game-content">
+                    <img src="ding.png" alt="">
+                    <div>
+                        <h4>Think quick!</h4>
+                        <p>Answer before the clock hits zero. Accuracy not required.</p>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- THE GAME LAB -->
+
+    <section class="game-section lab-section">
+
+        <h2 class="section-title">The Game Lab</h2>
+
+
+        <div class="lab-list">
+
+
+            <a href="first/index.html" class="lab-game">
+                <div>
+                    <h3>Which Happened First?</h3>
+                    <p>Do you remember these pop culture moments?</p>
+                </div>
+                <span class="arrow">&#8250;</span>
+            </a>
+
+            <a href="rank/index.html" class="lab-game">
+                <div>
+                    <h3>Rank Five</h3>
+                    <p>Five random things that need to be ranked.</p>
+                </div>
+                <span class="arrow">&#8250;</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+
+
+</main>
 
 
 
 
 
 
-
-<!-------------- MENU ---------------->
-<div class="menu-toggle" aria-label="Open menu">☰</div>
-
-<nav class="side-menu" id="sideMenu">
-  <button class="close-menu" aria-label="Close menu">×</button>
-
-  <div class="menu-selected">Home</div>
-  <a href="dial/index.html">Dial a Question</a>
-  <a href="rather/index.html">Would You Rather...?</a>
-  <a href="superlatives/index.html">Weird Superlatives</a>
-  <a href="hat/index.html">Scenes From a Hat</a>
-  <a href="ding/index.html">Beat the Ding!</a>
-  <a href="about.html" class="menu-bottom">About</a>
-</nav>
-
-<div class="overlay" id="overlay"></div>
-<!-------------- MENU ---------------->
-
-
-
-
-
-<div class="pagestructuretop">
-<div>
-
-<div class="gametitle">
-<span class="title-large">Dial a Question</span><br>
-<span class="title-small">and other conversational games</span>
-</div>
-
-<div class="tilestructure">
-
-
-<a href="dial/index.html" class="tile">
-<div class="tiletitle">Dial a Question</div>
-	<div class="tileblurb"><img src="dial.png" class="tileimage">Spin and answer. 
-	<div class="tilesubblurb">A low-pressure game to get people talking.</div>
-	</div>
-</a> 
-
-
-<a href="rather/index.html" class="tile">
-<div class="tiletitle" style="background-color: darkred;">Would You Rather...?</div>
-	<div class="tileblurb"><img src="rather.png" class="tileimage">Pick your preference.
-	<div class="tilesubblurb">Choose between thousands of ridiculous dilemmas.</div>
-	</div>
-</a> 
-
-<a href="superlatives/index.html" class="tile">
-<div class="tiletitle" style="background-color: darkgreen;">Weird Superlatives</div>
-	<div class="tileblurb"><img src="compare.png" class="tileimage">Find your fave.
-	<div class="tilesubblurb">Decide the best choice in absurd scenarios.</div>
-	</div>
-</a> 
-
-
-<a href="hat/index.html" class="tile">
-<div class="tiletitle" style="background-color: purple;">Scenes From a Hat</div>
-	<div class="tileblurb"><img src="hat.png" class="tileimage">Create a scene.
-	<div class="tilesubblurb">The classic improv game of rapid-fire scenarios.</div>
-	</div>
-</a>  
-
-
-<a href="ding/index.html" class="tile">
-<div class="tiletitle" style="background-color: sienna;">Beat the Ding!</div>
-	<div class="tileblurb"><img src="ding.png" class="tileimage">Think quick!
-	<div class="tilesubblurb">Answer before the clock hits zero. Accuracy not required.</div>
-	</div>
-</a>  
-
-
-
-
-
-
-</div>
-</div>
-
-<br><br>
-
-
-
-</div>
 
 
 
@@ -120,9 +152,6 @@
 <span class="footer-claim">No data collection.</span>
 <span class="footer-claim">Just conversational games.</span>
 </div>
-
-
-
 
 </body>
 </html>
