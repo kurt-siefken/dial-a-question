@@ -109,6 +109,8 @@ let dinglist = [
 ["Name 4 types of brushes and 1 ointment", 12],
 ["Name 4 things with shells and 2 people named Michelle", 13],
 ["Name 3 tropical islands and 2 things you'd want on a deserted island", 11],
+["Name 3 fake names you could use to check into a motel", 11],
+
 
 ];
 
