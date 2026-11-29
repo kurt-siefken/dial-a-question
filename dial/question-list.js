@@ -107,7 +107,7 @@ QuickQuestion  = [
 ["How well can you use chopsticks?"],
 ["Are you good at puzzles and riddles?"],
 ["Have you ever met anyone with the same birthday as you?"],
-["Do you like watching media with the subtitles on?"],
+["Do you like watching movies with the subtitles on?"],
 ["Do you remember the name of your first grade teacher?"],
 ["Are you more productive at 8am or 8pm?"],
 ["Where do you like to sit in a movie theater?"],
@@ -115,6 +115,7 @@ QuickQuestion  = [
 ["Do you remember your times tables?"],
 ["Have you ever broken a bone?"],
 ["What is the best thing about Thanksgiving?"],
+["How quickly could you put on a wet suit?"],
 
 ];
 
