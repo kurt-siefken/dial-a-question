@@ -71,7 +71,7 @@
     "A #2 pencil",
     "A sticker of a raccoon",
     "A velvet painting of Elvis",
-    "A blue-ribbon-winning 4-H pumpkin",
+    "A blue-ribbon-winning pumpkin",
     "Cubism",
     "A test tube of blue slime",
     "A wooden spoon",
@@ -303,9 +303,26 @@
     "A TV show called 'Secrets of the Aquarium'",
     "Annual migration",
     "A country music crossover hit",
+    "Finger guns with a 'Pew! Pew! Pew!' sound",
+    "The robot uprising of 2038",
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
 
   ];
 
