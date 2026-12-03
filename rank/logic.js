@@ -11,6 +11,7 @@ const EXTRA_STEPS_PER_ROW = 7;   // Each later row rolls a little longer
 const MIN_STEP_MS = 35;          // Fast scrolling speed
 const SLOWDOWN_MS = 50;        // Extra time added near the final answer
 
+let remainingPool = [];
 let items = pool.slice(0, 5);
 let dragged = null;
 let spinning = false;
@@ -20,12 +21,26 @@ function randomChoice() {
 }
 
 function chooseFive() {
-  const shuffled = [...pool];
-  for (let i = shuffled.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-  }
-  return shuffled.slice(0, 5);
+    const selected = [];
+
+    while (selected.length < 5) {
+
+        // Refill the pool when all entries have been used
+        if (remainingPool.length === 0) {
+            remainingPool = [...new Set(pool)];
+        }
+
+        // Pick a random entry from the remaining pool
+        const index = Math.floor(Math.random() * remainingPool.length);
+        const [choice] = remainingPool.splice(index, 1);
+
+        // Prevent duplicates within the same round
+        if (!selected.includes(choice)) {
+            selected.push(choice);
+        }
+    }
+
+    return selected;
 }
 
 function render() {
