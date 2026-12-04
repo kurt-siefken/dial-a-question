@@ -11,6 +11,7 @@
     const labGames = [
         ["Which Happened First?", "../first/index.html"],
         ["Rank Five", "../rank/index.html"],
+        ["On a Scale of 1 to 10...", "../scale/index.html"],
     ];
 
 

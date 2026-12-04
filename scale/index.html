@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>On a scale of 1 to 10...</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="favicon.png">
+<link rel="stylesheet" href="../shared/navigation.css">
+<script src="../shared/navigation.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <h1>On a scale of 1 to 10...</h1>
+
+    <div class="slot" id="slot" aria-label="Random sentence selector">
+      <div class="reel" id="reel">
+        <div class="sentence"></div>
+      </div>
+    </div>
+
+<div class="rating-area">
+  <div class="your-rating"><span>Your rating:</span><span id="ratingValue"></span></div>
+
+  <input
+    type="range"
+    id="ratingSlider"
+    min="1"
+    max="10"
+    step="1"
+    value="0"
+  >
+</div>
+
+    <button id="spinButton" type="button">SPIN</button>
+    <div id="announcement" role="status" aria-live="polite" class="sr-only"></div>
+  </main>
+
+  <script src="sentences.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
