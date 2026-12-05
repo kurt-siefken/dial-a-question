@@ -82,13 +82,12 @@
       "How comfortable would you be holding a snake?",
       "How much of a creature of habit are you?",
       "How much do you prepare for an impending storm?",
-      "How good is your social media game?",
+      "How good is your social media presence?",
       "How would you feel about living in North Carolina?",
       "How much do you trust a mechanic to give you a fair price?",
       "How tidy is your living space?",
       "How much does it bother you when someone leaves 1 second on the microwave?",
       "How nervous would you be giving a talk on a familiar topic to a small crowd?",
-      "How good are you at frag baddies in a video game?",
       "How appealing is birdwatching as a hobby?",
       "How much do you enjoy reading fiction?",
       "How interested are you in history?",
@@ -101,9 +100,33 @@
       "How much do you like being indoors?",
       "How good are you at making sound effects?",
       "How much does it bother you when people correct your grammar?",
+      "How self-conscious would you be wearing fuzzy slippers to a wedding reception?",
+      "How hard is it for you to keep a secret?",
+      "How much do you resist a good gossip session?",
+      "How comfortable would you be living in a town where everyone knows everyone else?",
+      "How good would you be as a court jester entertaining royalty in the Middle Ages?",
+      "How good of a liar are you?",
+      "How comfortable would you be having a professional portrait painted of yourself?",
+      "How much would you enjoy living in a hotel permanently?",
+      "How much would you like being famous enough that people recognize you on the street?",
+      "How comfortable would you be eating a meal without knowing what any of the ingredients were?",
+      "How much would you enjoy living somewhere with only one season?",
+      "How daring would you be exploring abandoned areas?",
+      "How much would you enjoy having a pen pal to exchange hand-written letters?",
+      "How nervous would you be sleeping in a supposedly haunted hotel room?",
+      "How good would you be at sitting alone in an empty room for an hour?",
+      "How spry are you?",
+      "How comfortable are you in a thunderstorm?",
+      "How good are you at recommending movies?",
+      "How comfortable would you be if you met your doppelgänger?",
+      "How much existential dread do you have?",
+      "How nosy are you?",
+
+
+
+
 
     ];
-
 
 
 
