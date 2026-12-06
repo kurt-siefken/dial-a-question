@@ -121,7 +121,7 @@
       "How comfortable would you be if you met your doppelgänger?",
       "How much existential dread do you have?",
       "How nosy are you?",
-
+      "How much of a badass are you?",
 
 
 

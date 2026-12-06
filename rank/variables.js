@@ -305,10 +305,10 @@
     "A country music crossover hit",
     "Finger guns with a 'Pew! Pew! Pew!' sound",
     "The robot uprising of 2038",
-
-
-
-
+    "Second chances",
+    "Gourmet ramen noodles",
+    "A secret passageway",
+    "Playing badminton",
 
 
 
