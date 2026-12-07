@@ -65,7 +65,7 @@
       "How good are you at guessing the temperature outside?",
       "How good are you at recognizing voices?",
       "How good are you at taking photos for other people?",
-      "	How good would you be at working in sales?",
+      "How good would you be at working in sales?",
       "How much do you enjoy looking at maps?",
       "How much do you enjoy lying in a hammock?",
       "How uncomfortable do squishy sounds make you?",
@@ -122,9 +122,9 @@
       "How much existential dread do you have?",
       "How nosy are you?",
       "How much of a badass are you?",
-
-
-
+      "How much would you talk to a celebrity behind you xin line at a coffee shop?",
+      "How much do you like animation?",
+      "How much does being sticky bother you?",
 
     ];
 

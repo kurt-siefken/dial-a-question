@@ -18,7 +18,7 @@
     "Ambiguity",   
     "A rose tattoo",  
     "A jar of sand",  
-    "A souvenir T-shirt from Niagara Falls",  
+    "A souvenir T-shirt from Mt. Rushmore",  
     "Former President James K. Polk", 
     "A coupon for $1.50 off your next car wash", 
     "A bucket with no holes", 
@@ -106,7 +106,7 @@
     "A checklist of believable excuses",
     "A traffic cone",
     "A well organized queue",
-    "A decorative plate depicting Nebraska",
+    "A decorative plate from Nebraska",
     "Spray-on butter",
     "A gravy boat",
     "Hard rain",
@@ -282,14 +282,14 @@
     "Mediocrity",
     "A big splat",
     "The Chunnel",
-    "The Sydney Harbour Bridge",
+    "The Sydney Opera House",
     "Sir Isaac Newton",
     "Button fly jeans",
     "Ominous music in a horror movie",
     "Kepler's third law of planetary motion",
     "A noticeable haircut",
     "The doomsday machine",
-    "A sea lion named Agatha",
+    "A sea lion named Doris",
     "Galileo's Paradox of the Infinite",
     "A jar of marbles",
     "A reliable spare tire",
@@ -309,8 +309,8 @@
     "Gourmet ramen noodles",
     "A secret passageway",
     "Playing badminton",
-
-
+    "Fireworks at midnight on New Year's",
+    "Ghost stories",
 
 
 
