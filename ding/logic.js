@@ -122,6 +122,7 @@ current=selectedTime;
 updateCountdownStyle();
 
     if (current <= 0) {
+       playDing();
       clearInterval(timer);
       timer = null;
       EndTimer();
@@ -159,6 +160,7 @@ function EndTimer() {
 	document.getElementById("TimerShell").classList.add("TimerOff");
 	document.getElementById("TimerShell").classList.remove("TimerOn");
 	countdownEl.classList.remove("warning", "danger");
+
 }
 
 
@@ -173,6 +175,92 @@ function updateCountdownStyle() {
     countdownEl.classList.add("warning");
   }
 }
+
+
+
+
+
+
+
+
+let ctx = null;
+let dingBuffer = null;
+
+// 1. Pre-render silently using OfflineAudioContext ONLY (no autoplay warning)
+async function preloadDing() {
+  const sampleRate = 44100;
+  const duration = 1.1;
+  const offlineCtx = new OfflineAudioContext(1, sampleRate * duration, sampleRate);
+
+  const osc1 = offlineCtx.createOscillator();
+  const osc2 = offlineCtx.createOscillator();
+  const gain = offlineCtx.createGain();
+
+  osc1.type = 'sine';
+  osc2.type = 'sine';
+  osc1.frequency.setValueAtTime(1318.51, 0);
+  osc2.frequency.setValueAtTime(1975.53, 0);
+
+  gain.gain.setValueAtTime(0.3, 0);
+  gain.gain.exponentialRampToValueAtTime(0.0001, duration);
+
+  osc1.connect(gain);
+  osc2.connect(gain);
+  gain.connect(offlineCtx.destination);
+
+  osc1.start(0);
+  osc2.start(0);
+
+  dingBuffer = await offlineCtx.startRendering();
+}
+
+// 2. Initialize & unlock on valid Chrome user gestures ('click', 'keydown', 'touchend')
+function unlockAudio() {
+  if (!ctx) {
+    ctx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+  if (ctx.state === 'suspended') {
+    ctx.resume();
+  }
+  
+  // Clean up listeners once unlocked
+  if (ctx.state === 'running') {
+    ['click', 'keydown', 'touchend'].forEach(evt => 
+      window.removeEventListener(evt, unlockAudio)
+    );
+  }
+}
+
+['click', 'keydown', 'touchend'].forEach(evt => 
+  window.addEventListener(evt, unlockAudio)
+);
+
+// 3. Play instantly when timer hits 0
+function playDing() {
+  if (!dingBuffer) return;
+  if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+  if (ctx.state === 'suspended') ctx.resume();
+
+  const source = ctx.createBufferSource();
+  source.buffer = dingBuffer;
+  source.connect(ctx.destination);
+  source.start(0);
+}
+
+preloadDing();
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

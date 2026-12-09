@@ -124,7 +124,14 @@
       "How much of a badass are you?",
       "How much would you talk to a celebrity behind you xin line at a coffee shop?",
       "How much do you like animation?",
-      "How much does being sticky bother you?",
+      "How much does feeling sticky bother you?",
+
+
+
+
+
+
+
 
     ];
 
