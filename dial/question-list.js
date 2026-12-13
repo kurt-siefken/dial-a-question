@@ -330,7 +330,7 @@ RidicQuestion = [
 ["You have a cut on your forehead and you have to wear a decorated bandaid. What decoration do you choose?"],
 ["How much would you tip a magical genie who granted you 3 wishes?"],
 ["Someone says they bought you a birthday present that starts with the letter G. What do you hope it is?"],
-["Make up a sentence so full of bizarre words that it has probably never been said in all of human history."],
+["What is a sentence that has never been said in all of human history?"],
 ["If you needed to launder money, what kind of business would you set up?"],
 ["Where would you not want to live because it is hard to spell?"],
 ["You have a date planned with a successful politician, but you only have $30. What is your plan?"],
