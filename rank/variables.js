@@ -20,7 +20,7 @@
     "A jar of sand",  
     "A souvenir T-shirt from Mt. Rushmore",  
     "Former President James K. Polk", 
-    "A coupon for $1.50 off your next car wash", 
+    "A coupon for a free car wash", 
     "A bucket with no holes", 
     "Santa Fe, New Mexico", 
     "An aisle seat", 
@@ -309,15 +309,15 @@
     "Gourmet ramen noodles",
     "A secret passageway",
     "Playing badminton",
-    "Fireworks at midnight on New Year's",
+    "Fireworks at midnight on New Year's Eve",
     "Ghost stories",
     "Cherry flavored Jell-O",
-
-
-
-
-
-
+    "A kaleidoscope",
+    "A perfectly crafted paper airplane",
+    "An octopus",
+    "Antarctica",
+    "Neil Armstrong's Spacesuit", 
+    "Bonus points", 
 
 
 
