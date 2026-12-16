@@ -318,11 +318,19 @@
     "Antarctica",
     "Neil Armstrong's Spacesuit", 
     "Bonus points", 
+    "A glass of grapefruit juice", 
+    "A well-hit baseball",
+    "A valuable collection of antique postcards",
+    "A Fabergé egg",
+    "The great mummy awakening",   
+    "A buffalo stampede",   
+    "Objectivity",
+    "Anti-fungal cream",
+    "The Muppets",
 
 
 
 
-    
 
   ];
 
