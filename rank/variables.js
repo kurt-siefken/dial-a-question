@@ -71,7 +71,7 @@
     "A #2 pencil",
     "A sticker of a raccoon",
     "A velvet painting of Elvis",
-    "A blue-ribbon-winning pumpkin",
+    "A blue ribbon winning pumpkin",
     "Cubism",
     "A test tube of blue slime",
     "A wooden spoon",
@@ -128,7 +128,6 @@
     "The final round of a job interview",
     "A classy Hawaiian shirt",
     "The collective works of Charles Dickens",
-    "Cartoon thought bubbles",
     "Podcasting",
     "Etiquette",
     "Tradition",
@@ -316,7 +315,7 @@
     "A perfectly crafted paper airplane",
     "An octopus",
     "Antarctica",
-    "Neil Armstrong's Spacesuit", 
+    "Neil Armstrong's spacesuit", 
     "Bonus points", 
     "A glass of grapefruit juice", 
     "A well-hit baseball",
@@ -327,6 +326,15 @@
     "Objectivity",
     "Anti-fungal cream",
     "The Muppets",
+    "Jelly bean shoes",
+    "An anonymous donor",
+    "Line dancing",
+    "A warm shirt fresh from the dryer",
+    "Full slop mode",
+    "The word 'lasagna'",
+    "TV bloopers",
+
+
 
 
 
