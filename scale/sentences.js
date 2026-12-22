@@ -119,7 +119,7 @@
       "How comfortable are you in a thunderstorm?",
       "How good are you at recommending movies?",
       "How comfortable would you be if you met your doppelgänger?",
-      "How much existential dread do you have?",
+      "How much existential angst do you feel?",
       "How nosy are you?",
       "How much of a badass are you?",
       "How much would you talk to a celebrity behind you xin line at a coffee shop?",

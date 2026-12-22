@@ -231,7 +231,7 @@
     "A cheesemonger at a farmers market",
     "A koala hat",
     "A beaver mascot costume",
-    "'Welcome to...' state signs",
+    "'Welcome to...' signs",
     "The Olympic decathlon",
     "The free space in bingo",
     "A football game in a blizzard",
@@ -333,6 +333,25 @@
     "Full slop mode",
     "The word 'lasagna'",
     "TV bloopers",
+    "'Better safe than sorry!'",
+    "The suburbs",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
