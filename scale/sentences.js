@@ -125,8 +125,8 @@
       "How much would you talk to a celebrity behind you xin line at a coffee shop?",
       "How much do you like animation?",
       "How much does feeling sticky bother you?",
-
-
+      "How much do you like having your picture taken?",
+      "How attractive are you to mosquitoes?",
 
 
 
