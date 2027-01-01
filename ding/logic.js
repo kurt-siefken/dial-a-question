@@ -4,7 +4,16 @@ setTimeout(function(){
 
 let selectedTime = null;
 const countdownEl = document.getElementById("TimerButton");
+const successEl = document.getElementById("SuccessMessage");
 
+const successMessages = [
+    "Phew!",
+    "Made it!",
+    "No ding!",
+    "Ding dodged!",
+    "With time to spare!",
+    "Nicely done!",
+];
 
 function NewGame() {
 
@@ -16,6 +25,11 @@ renderRandomItems(dinglist, count = 8)
 
 
 function StartAnimation() {
+  successEl.textContent = "";
+successEl.classList.remove("celebrate");
+
+document.getElementById("TimerShell")
+    .classList.remove("beat-ding");
 	countdownEl.classList.remove("warning", "danger");
 	countdownEl.classList.remove("explode");
 	document.getElementById("SceneList").classList.add("startanimation");
@@ -100,12 +114,13 @@ function StartStopTimer() {
 
 
 
-  if (timer) {
+if (timer) {
     clearInterval(timer);
     timer = null;
     EndTimer();
+    CelebrateSuccess();
     return;
-  }
+}
 StartTimer();
 
 current=selectedTime;
@@ -250,7 +265,19 @@ function playDing() {
 preloadDing();
 
 
+function CelebrateSuccess() {
 
+    const randomIndex = Math.floor(
+        Math.random() * successMessages.length
+    );
+
+    successEl.textContent = successMessages[randomIndex];
+
+    successEl.classList.add("celebrate");
+
+    document.getElementById("TimerShell")
+        .classList.add("beat-ding");
+}
 
 
 

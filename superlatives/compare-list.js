@@ -222,7 +222,7 @@ CompareAdjective  = [
 ["would you put on a cake"],
 ["would you never buy in bulk at a wholesale store"],
 ["would Santa Claus leave in your stocking"],
-["would two people in a romcom fall in love over"],
+["would make two people in a romcom fall in love"],
 ["is most misunderstood"],
 ["could you throw the farthest"],
 ["would you buy right now if money were no object"],

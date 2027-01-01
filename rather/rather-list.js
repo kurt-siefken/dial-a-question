@@ -59,7 +59,7 @@ const Rather = [
 ["perform an edgy stand-up comedy set about foot fungus"],
 ["deejay a weekly radio show of experimental acid jazz"],
 ["be fined 25 cents every time you use the letter V"],
-["ask if they have sarsaparilla every time someone takes your order"],
+["ask if they have sarsaparilla every time you order food"],
 ["only drink by using a licorice straw"],
 ["decorate your lawn with a flock of plastic flamingos"],
 ["sit next to a talkative ventriloquist on a 10-hour flight"],
@@ -135,6 +135,14 @@ const Rather = [
 ["always order off the kids menu"],
 ["walk along a forest trail alone at night"],
 ["live in the median of a busy highway"],
+["drive a hearse as your everyday car"],
+["suffer a humiliating loss on Jeopardy!"],
+
+
+
+
+
+
 
 
 
