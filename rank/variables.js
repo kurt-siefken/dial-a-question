@@ -54,7 +54,7 @@
     "A productive sneeze",
     "A jar of homemade pickles",
     "An ominous fortune cookie",
-    "Your slightly distracted therapist",
+    "Your productive but slightly distracted therapist",
     "A child with a mischievous grin",
     "Your local meteorologist",
     "A mysterious briefcase",
@@ -272,7 +272,7 @@
     "A bobblehead doll of Ludwig van Beethoven",
     "A professor in deep thought eating a sandwich on the steps of a lighthouse",
     "Being slightly overdressed",
-    "A moose that is free of brain worms",
+    "A moose with no brain worms",
     "A wrong-way concurrency",
     "The Parthenon",
     "The Hanging Gardens of Babylon",
@@ -335,13 +335,13 @@
     "TV bloopers",
     "'Better safe than sorry!'",
     "The suburbs",
-
-
-
-
-
-
-
+    "Your stringent life coach",
+    "An 80% accurate financial advisor",
+    "Spraying whipped cream directly into your mouth",
+    "Expensive jewelry",
+    "Sore muscles",
+    "Bubbles",
+    "Skipping rocks",
 
 
 
